@@ -1,0 +1,53 @@
+body {
+    background: #6ae0ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    flex-direction: column;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.button-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 24px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s ease;
+}
+
+#yesBtn {
+    background: #ff6afc;
+    color: white;
+    z-index: 10;
+    position: relative;
+}
+
+#noBtn {
+    background: #ff001f;
+    border: 2px solid #ff1a1a;
+    color: white;
+    position: relative;
+    z-index: 20;
+}
+
+.gif_container img {
+    width: 300px;
+    border-radius: 12px;
+}

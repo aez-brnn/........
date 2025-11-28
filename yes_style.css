@@ -1,0 +1,28 @@
+body {
+    background: #87CEFA; /* light blue */
+    font-family: Arial, sans-serif;
+    text-align: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.yes-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header_text {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #ffffff;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+.gif_container img {
+    width: 300px;
+    border-radius: 12px;
+}
